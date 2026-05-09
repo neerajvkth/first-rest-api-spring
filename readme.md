@@ -157,5 +157,6 @@ The application follows a layered architecture:
 ![GET request](screenshots/get.png)
 ![DELETE request](screenshots/delete.png)
 ![PUT request](screenshots/put.png)
-![H2 Console 1](screenshots/h2 product 1.png)
-![POST execute](screenshots/post execute.png)
+![H2 Console 1](screenshots/h2-product-1.png)
+
+![POST execute](screenshots/post-execute.png)
